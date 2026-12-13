@@ -9,8 +9,8 @@ let repoCount = 2
 
 const gameName = new String('Kaustubh')
 
-// console.log(gameName[0]);
-// console.log(gameName.__proto__);
+console.log(gameName[0]);
+console.log(gameName.__proto__); //shows object
 
 
 console.log(gameName.length);
@@ -23,14 +23,17 @@ console.log(newString);
 const anotherString = gameName.slice(-8, 5)
 console.log(anotherString);
 
-// const newStringOne = "   hitesh    "
-// console.log(newStringOne);
-// console.log(newStringOne.trim());
+const newStringOne = "   kaustubh    "
+console.log(newStringOne);
+console.log(newStringOne.trim()); //trimstart(), trimend() aare also there
 
-// const url = "https://hitesh.com/hitesh%20choudhary"
+const url = "https://mridul.com/mridul%20agr."
 
-// console.log(url.replace('%20', '-'))
+console.log(url.replace('%20', '-'))
 
-// console.log(url.includes('sundar'))
+console.log(url.includes('agr'))
 
-// console.log(gameName.split('-'));
+console.log(gameName.split(''));
+//converting STRING into ARRAY based on a seperator e.g " ", "-",etc
+
+console.log(`Hey, this is it about strings, ${gameName} is my name`);
