@@ -18,8 +18,25 @@ if (userEmail) {
 // }
 
 //Empty Object checking
-const emptyObj = {}
+const emptyObj = {
+    name: "Kaustubh",
+    profession: "Student",
+    age: 20
+}
 
 if (Object.keys(emptyObj).length === 0) {
     console.log("Object is empty");
+}else{
+    console.log(emptyObj);
 }
+
+
+// Nullish Coalescing Operator (??): null undefined
+
+let val1;
+// val1 = 5 ?? 10
+// val1 = null ?? 10
+// val1 = undefined ?? 15
+val1 = null ?? undefined ?? 20
+
+console.log(val1);
